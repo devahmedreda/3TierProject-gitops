@@ -16,10 +16,10 @@ taskmaster-gitops/
 │   ├── frontend.yaml       # Frontend Deployment + Service
 │   ├── mongodb.yaml        # MongoDB Deployment + Service + PVC
 │   ├── mongo-configmap.yaml
-│   └── mongosecret.yaml
+│   └── mongosecret.yaml    # Not in Git, create mongodb-secret in the cluster
 ├── argocd/
 │   ├── application.yaml    # ArgoCD Application (app workloads)
-│   └── monitoring.yaml     # ArgoCD Application (Prometheus + Grafana)
+│   └── monitoring.yaml     # ArgoCD Application (Prometheus + Grafana), needs the grafana-admin secret
 └── terraform/              # AWS Infrastructure as Code
     ├── main.tf
     ├── variables.tf
